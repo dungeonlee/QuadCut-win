@@ -6,6 +6,22 @@ Each release lists the same items twice — Chinese first, then English. The two
 
 ---
 
+## 1.8.5.1 · 2026-12-05
+
+**中文**
+
+- 修好「在 QuadCut 里双击 exe，整个界面卡死」：交给系统启动程序的动作挪到后台线程，目标要过 SmartScreen / 杀软扫描、或者自身启动很慢时，界面不再跟着一起卡住（资源管理器之所以没事，是因为它把启动交给自己的后台线程）
+- 从别的目录拷来的文件，粘贴时遇到同名会先问一句：**重命名**（默认，新来的存成「名字 副本1」）还是 **替换**（用新的覆盖旧的）；选取消就不粘
+- 同一目录里复制再粘贴不打扰，直接生成「名字 副本1」「名字 副本2」；命名格式从原来的「副本」「副本 2」统一成带序号的「副本1」「副本2」，目录名带点（如 `v1.2`）也不会再把 `.2` 当成扩展名
+
+**English**
+
+- Fixed QuadCut freezing entirely when you double-click an exe inside it: handing the file to the shell now happens on a background thread, so a target that has to go through SmartScreen / antivirus scanning, or simply takes a while to start, no longer drags the whole UI down with it (Explorer stays responsive because it hands the launch to its own background thread)
+- Pasting a file that already exists under the same name — coming from another folder — now asks first: **rename** (the default, the newcomer is saved as "name copy1") or **replace** (overwrite the old one); cancelling skips the paste
+- Copying and pasting inside the same folder stays quiet and just produces "name copy1", "name copy2"; the naming is now consistently numbered ("copy1", "copy2") instead of the old "copy" / "copy 2", and folder names containing a dot (like `v1.2`) no longer lose the ".2" as if it were an extension
+
+---
+
 ## 1.8.5 · 2026-11-22
 
 **中文**
