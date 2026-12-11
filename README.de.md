@@ -28,6 +28,8 @@ QuadCut legt das alles auf einen Bildschirm: vier Bereiche gleichzeitig offen, l
 
 Vier, drei oder zwei Bereiche, jederzeit umschaltbar, und jeder Bereich kann mehrere Tabs halten. Links auswählen, rechts ablegen: `Ctrl+X` / `Ctrl+V` zwischen den Bereichen verschiebt die Dateien, ohne dass man zwischen zwei Explorer-Fenstern hin und her springt. Tabs lassen sich per Ziehen umsortieren, in einen anderen Bereich ziehen oder in die Seitenleiste ziehen, wo sie zu Lesezeichen werden.
 
+![Die Vier-Fenster-Übersicht: Seitenleiste links, eigene Tabs je Fenster, Vorschau unten rechts](docs/four-panes.jpg)
+
 ## Den ganzen PC mit einem Tastendruck durchsuchen
 
 ![Die globale Suche in der Mitte der Titelleiste, Treffer im Bereich der Fenster](docs/search-en.png)

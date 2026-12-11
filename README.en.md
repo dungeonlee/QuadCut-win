@@ -28,6 +28,8 @@ QuadCut lays it all out on a single screen: four panes open at once, pick on the
 
 Switch between four, three or two panes at any time, and each pane can hold multiple tabs. Pick on the left, drop on the right — `Ctrl+X` / `Ctrl+V` between panes moves files, so you never bounce between two Explorer windows. Tabs can be dragged to reorder, dragged into another pane, or dragged into the sidebar to become a bookmark.
 
+![The four-pane overview: sidebar on the left, each pane with its own tabs, preview open at the bottom right](docs/four-panes.jpg)
+
 ## Search the whole PC with one keystroke
 
 ![The global search box in the title bar, results filling the pane area](docs/search-en.png)

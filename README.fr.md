@@ -28,6 +28,8 @@ QuadCut étale tout cela sur un seul écran : quatre volets ouverts en même tem
 
 Quatre, trois ou deux volets, commutable à tout moment, et chaque volet peut contenir plusieurs onglets. On choisit à gauche, on dépose à droite : `Ctrl+X` / `Ctrl+V` entre volets déplace les fichiers, sans passer son temps entre deux fenêtres de l'Explorateur. Les onglets se réordonnent par glisser, se déplacent vers un autre volet, ou se déposent dans la barre latérale pour devenir des favoris.
 
+![Vue d'ensemble des quatre volets : barre latérale à gauche, onglets par volet, aperçu en bas à droite](docs/four-panes.jpg)
+
 ## Rechercher sur tout le PC d'un raccourci
 
 ![La recherche globale au centre de la barre de titre, les résultats dans la zone des volets](docs/search-en.png)
