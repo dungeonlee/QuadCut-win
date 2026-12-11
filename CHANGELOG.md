@@ -6,6 +6,30 @@ Each release lists the same items twice — Chinese first, then English. The two
 
 ---
 
+## 1.8.6 · 2026-12-11
+
+**中文**
+
+- 标题栏中间加了**全局搜索**：`Ctrl+F` 聚焦，三档范围（当前文件夹 / 含子文件夹 / 整台电脑），结果用宽表格铺在右侧格子区（左边快捷栏照样看得见），带图标、点表头排序、可拖列宽，双击结果让当前格子跳过去并选中它
+- 搜索靠一个独立的索引引擎：读 NTFS 的 `$MFT` 建全盘索引（管理员权限约 1 分钟，之后秒开）；普通权限会退回目录遍历，慢一些但同样能用。「含子文件夹」不会为了搜一个子目录去建全盘索引
+- 左侧快捷栏改成**磁贴网格**：图标在上、文字在下，图标 24px；侧栏 152 最窄也显示 2 列，拖到最宽 360 显示 4 列；网格里拖动排序按最近项判断，不再插错位置
+- 第 4 套主题「**暖麦**」：暖米白底 + 橙黄强调，标题栏右侧多一个色块
+- 菜单间距大幅收紧（顶层菜单左右内边距 12 → 5）：法语、德语的菜单名比中文长一倍，之前会把最后一项「界面语言」挤出标题栏，一旦挤没连语言都切不回来；现在七种语言的菜单都完整显示，另外右键标题栏 Logo 也能切语言
+- 搜索、暖麦主题、粘贴冲突对话框的文案补齐了七种语言
+- 预览栏的尺寸行加上**总像素数**：`1088 × 1928 像素 · 2.1 百万像素`
+
+**English**
+
+- Added a **global search** in the middle of the title bar: `Ctrl+F` focuses it, three scopes (current folder / include subfolders / entire PC), results in a wide table over the pane area only (the shortcut bar stays visible), with icons, click-to-sort headers, draggable columns, and double-click to jump to and select the file in the active pane
+- The search is backed by a standalone index engine: it reads the NTFS `$MFT` to index whole drives (about a minute as administrator, instant afterwards); without elevation it falls back to walking directories — slower but functional. "Include subfolders" never builds a full-disk index just to search one subtree
+- The shortcut bar is now a **tile grid**: icon on top, name below, 24px icons; two columns at the narrowest 152px, four columns at the widest 360px; drag-to-reorder uses nearest-tile hit testing so tiles no longer land in the wrong slot
+- Added a fourth theme, **Warm Wheat**: warm off-white with an amber accent, with its own swatch in the title bar
+- Tightened the menu spacing considerably (top-level menu padding 12 → 5): French and German menu names are twice as long as Chinese, and the last item ("Language") used to be pushed out of the title bar — once gone there was no way back. All seven languages now fit, and right-clicking the title-bar logo also opens the language menu
+- Translated the search UI, the new theme and the paste-conflict dialog into all seven languages
+- The preview panel's size row now shows the **megapixel count**: `1088 × 1928 px · 2.1 MP`
+
+---
+
 ## 1.8.5.1 · 2026-12-05
 
 **中文**
