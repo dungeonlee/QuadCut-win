@@ -28,11 +28,19 @@ QuadCut étale tout cela sur un seul écran : quatre volets ouverts en même tem
 
 Quatre, trois ou deux volets, commutable à tout moment, et chaque volet peut contenir plusieurs onglets. On choisit à gauche, on dépose à droite : `Ctrl+X` / `Ctrl+V` entre volets déplace les fichiers, sans passer son temps entre deux fenêtres de l'Explorateur. Les onglets se réordonnent par glisser, se déplacent vers un autre volet, ou se déposent dans la barre latérale pour devenir des favoris.
 
+## Rechercher sur tout le PC d'un raccourci
+
+![La recherche globale au centre de la barre de titre, les résultats dans la zone des volets](docs/search-en.png)
+
+La zone de recherche occupe le centre de la barre de titre ; `Ctrl+F` y place le curseur à tout moment. Choisissez la portée à droite : **dossier actuel**, **inclure les sous-dossiers** ou **tout l'ordinateur**. Les deux premières répondent instantanément ; la dernière s'appuie sur un index construit en lisant le `$MFT` de NTFS (environ une minute la première fois, instantané ensuite).
+
+Les résultats n'occupent que la zone des volets — la barre latérale reste visible — avec icônes, en-têtes triables et colonnes redimensionnables. Double-cliquez sur un résultat : le volet actif s'y rend avec le fichier déjà sélectionné, sans avoir à deviner sur quel disque il se trouvait.
+
 ## Des thèmes qui reposent les yeux
 
 ![Le thème vert clair, reposant pour les yeux](docs/1.png)
 
-Fixer le même gris pâle toute la journée est ce qu'il y a de plus fatigant. Trois palettes — clair, sombre et vert reposant — permettent de s'accorder à la lumière du jour et à l'humeur, pour trier et ranger plus longtemps sans se fatiguer les yeux. Le changement est immédiat et le choix est conservé après redémarrage.
+Fixer le même gris pâle toute la journée est ce qu'il y a de plus fatigant. Quatre palettes — clair, sombre, vert reposant et blé chaud — permettent de s'accorder à la lumière du jour et à l'humeur, pour trier et ranger plus longtemps sans se fatiguer les yeux. Le changement est immédiat et le choix est conservé après redémarrage.
 
 ## Vérifier la netteté : Ctrl pour le 100 %
 
@@ -64,9 +72,11 @@ Besoin soudain de se concentrer sur un seul dossier ? Un clic pour agrandir et v
 
 ## Des favoris qu'on ajoute et retire à volonté
 
-![Les entrées de la barre latérale s'ajoutent et se retirent librement](docs/8.png)
+![La grille de tuiles de la barre latérale et mes favoris](docs/sidebar-tiles.png)
 
 Épinglez vos emplacements habituels dans la barre latérale pour y aller d'un clic ; masquez ceux dont vous n'avez pas besoin (Musique, Vidéos, un disque) par clic droit, et retrouvez-les avec un seul « tout afficher » — le masquage ne concerne que la barre, jamais un dossier sur le disque. La barre entière peut aussi passer à droite de la fenêtre, avec sa largeur, ses favoris et ses éléments masqués.
+
+La barre elle-même est une grille de tuiles : icône au-dessus, nom en dessous, le nombre de colonnes suivant la largeur — deux au plus étroit, quatre au plus large.
 
 ## Un affichage qui suit votre écran
 

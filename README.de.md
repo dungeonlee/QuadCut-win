@@ -28,11 +28,19 @@ QuadCut legt das alles auf einen Bildschirm: vier Bereiche gleichzeitig offen, l
 
 Vier, drei oder zwei Bereiche, jederzeit umschaltbar, und jeder Bereich kann mehrere Tabs halten. Links auswählen, rechts ablegen: `Ctrl+X` / `Ctrl+V` zwischen den Bereichen verschiebt die Dateien, ohne dass man zwischen zwei Explorer-Fenstern hin und her springt. Tabs lassen sich per Ziehen umsortieren, in einen anderen Bereich ziehen oder in die Seitenleiste ziehen, wo sie zu Lesezeichen werden.
 
+## Den ganzen PC mit einem Tastendruck durchsuchen
+
+![Die globale Suche in der Mitte der Titelleiste, Treffer im Bereich der Fenster](docs/search-en.png)
+
+Das Suchfeld sitzt in der Mitte der Titelleiste; `Strg+F` setzt den Fokus von überall. Rechts den Bereich wählen: **aktueller Ordner**, **Unterordner einbeziehen** oder **gesamter PC**. Die ersten beiden antworten sofort; die letzte nutzt einen Index, der aus dem NTFS-`$MFT` aufgebaut wird (beim ersten Mal etwa eine Minute, danach sofort).
+
+Die Treffer füllen nur den Bereich der Fenster – die Seitenleiste bleibt sichtbar – mit Symbolen, sortierbaren Spaltenköpfen und ziehbaren Spaltenbreiten. Doppelklick auf einen Treffer, und das aktive Fenster springt dorthin und hat die Datei bereits ausgewählt.
+
 ## Farbvarianten gegen müde Augen
 
 ![Das hellgrüne Augenschon-Design](docs/1.png)
 
-Den ganzen Tag auf dasselbe blasse Grau zu starren, ermüdet am meisten. Drei Paletten – hell, dunkel und augenschonendes Grün – lassen sich dem Licht des Tages und der Stimmung anpassen, sodass stundenlanges Aussortieren und Aufräumen weniger anstrengt. Der Wechsel wirkt sofort und bleibt nach einem Neustart erhalten.
+Den ganzen Tag auf dasselbe blasse Grau zu starren, ermüdet am meisten. Vier Paletten – hell, dunkel, augenschonendes Grün und Warmweizen – lassen sich dem Licht des Tages und der Stimmung anpassen, sodass stundenlanges Aussortieren und Aufräumen weniger anstrengt. Der Wechsel wirkt sofort und bleibt nach einem Neustart erhalten.
 
 ## Schärfe prüfen: Strg für 100 %
 
@@ -64,9 +72,11 @@ Plötzlich volle Konzentration auf einen einzigen Ordner nötig? Ein Klick auf V
 
 ## Lesezeichen nach Bedarf
 
-![Einträge in der Seitenleiste lassen sich frei hinzufügen und entfernen](docs/8.png)
+![Das Kachelraster der Seitenleiste mit meinen Lesezeichen](docs/sidebar-tiles.png)
 
 Häufig genutzte Orte in der Seitenleiste anheften und mit einem Klick erreichen; unnötige (Musik, Videos, ein bestimmtes Laufwerk) per Rechtsklick ausblenden und mit einem einzigen „Alle anzeigen“ zurückholen – ausgeblendet wird nur in der Seitenleiste, nie ein Ordner auf der Festplatte. Die ganze Leiste lässt sich zudem an die rechte Fensterseite verschieben, samt Breite, Lesezeichen und ausgeblendeten Einträgen.
+
+Die Leiste selbst ist ein Kachelraster: Symbol oben, Name darunter, die Spaltenzahl folgt der Breite – zwei in der schmalsten, vier in der breitesten Einstellung.
 
 ## UI-Skalierung passend zum Monitor
 

@@ -28,11 +28,19 @@ QuadCut lays it all out on a single screen: four panes open at once, pick on the
 
 Switch between four, three or two panes at any time, and each pane can hold multiple tabs. Pick on the left, drop on the right — `Ctrl+X` / `Ctrl+V` between panes moves files, so you never bounce between two Explorer windows. Tabs can be dragged to reorder, dragged into another pane, or dragged into the sidebar to become a bookmark.
 
+## Search the whole PC with one keystroke
+
+![The global search box in the title bar, results filling the pane area](docs/search-en.png)
+
+The search box sits in the middle of the title bar; `Ctrl+F` focuses it from anywhere. Pick the scope on the right: **current folder**, **include subfolders**, or **the whole PC**. The first two answer instantly; the last one runs off an index built by reading the NTFS `$MFT` (about a minute the first time, instant afterwards).
+
+Results fill the pane area only — the sidebar stays visible — with icons, sortable headers and draggable columns. Double-click any hit and the active pane jumps to it with the file already selected; no need to guess which drive it was on.
+
 ## Themes that ease eye strain
 
 ![The light green eye-care theme](docs/1.png)
 
-Staring at the same pale grey all day is the most tiring part. Three palettes — light, dark and eye-care green — let you match the light in the room and your mood, so long culling and sorting sessions are easier on the eyes. Switching is instant, and the choice survives a restart.
+Staring at the same pale grey all day is the most tiring part. Four palettes — light, dark, eye-care green and warm wheat — let you match the light in the room and your mood, so long culling and sorting sessions are easier on the eyes. Switching is instant, and the choice survives a restart.
 
 ## Quick focus check: hold Ctrl for 100%
 
@@ -64,9 +72,11 @@ Suddenly need to concentrate on a single folder? Click to maximise and you get t
 
 ## Bookmarks you can add or remove at will
 
-![Sidebar entries can be added and removed freely](docs/8.png)
+![The tile grid of the sidebar and my bookmarks](docs/sidebar-tiles.png)
 
 Pin the places you use to the sidebar and reach them in one click; hide the ones you don't need (Music, Videos, a particular drive) from the right-click menu, and bring them back with a single "show all" — hiding only affects the sidebar, never a folder on disk. The whole bar can also move to the right side of the window, taking its width, bookmarks and hidden items along.
+
+The bar itself is a tile grid: icon on top, name below, the column count following the width — two at its narrowest, four at its widest, which turns it into a wall of icons you can read at a glance.
 
 ## UI scaling that follows your monitor
 
