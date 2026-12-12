@@ -34,9 +34,16 @@ Vier, drei oder zwei Bereiche, jederzeit umschaltbar, und jeder Bereich kann meh
 
 ![Die globale Suche in der Mitte der Titelleiste, Treffer im Bereich der Fenster](docs/search-en.png)
 
-Das Suchfeld sitzt in der Mitte der Titelleiste; `Strg+F` setzt den Fokus von überall. Rechts den Bereich wählen: **aktueller Ordner**, **Unterordner einbeziehen** oder **gesamter PC**. Die ersten beiden antworten sofort; die letzte nutzt einen Index, der aus dem NTFS-`$MFT` aufgebaut wird (beim ersten Mal etwa eine Minute, danach sofort).
+Das Suchfeld sitzt in der Mitte der Titelleiste; `Strg+F` setzt den Fokus von überall. Drei Bereiche — **aktueller Ordner**, **Unterordner einbeziehen**, **gesamter PC**. Die ersten beiden lesen das Verzeichnis live und sind damit immer aktuell; „gesamter PC" nutzt einen Index, den QuadCut selbst aufbaut, **ohne jede Fremd-Engine** — kein Everything, keine Windows-Suche.
 
-Die Treffer füllen nur den Bereich der Fenster – die Seitenleiste bleibt sichtbar – mit Symbolen, sortierbaren Spaltenköpfen und ziehbaren Spaltenbreiten. Doppelklick auf einen Treffer, und das aktive Fenster springt dorthin und hat die Datei bereits ausgewählt.
+Dieser Index wird direkt aus NTFS gelesen: einmal durch die `$MFT` (Master File Table des Dateisystems), 1,7 Millionen Pfade samt Größe und Änderungszeit, dann als Cache gespeichert. Das Laden dauert beim Start rund 2 Sekunden, eine Suche antwortet in 100–200 ms. Kein Dienst, kein Hintergrundprozess — QuadCut schließen, und nichts bleibt zurück.
+
+Treffer sind nach Relevanz sortiert, nicht alphabetisch: ein Treffer am Namensanfang steht vorn; `AppData`, `Windows`, `$Recycle.Bin` und `node_modules` — die Nester gleichnamiger Kopien — werden abgewertet, Office-Sperrdateien mit `~$` rutschen nach unten. Suche nach „MAC地址", und das gesuchte Dokument steht in den ersten drei Zeilen, nicht in der dreißigsten.
+
+Die Treffer füllen nur den Bereich der Fenster — die Seitenleiste bleibt sichtbar und bedienbar — mit echten Systemsymbolen, sortierbaren Spaltenköpfen und ziehbaren Spaltenbreiten. Doppelklick auf einen Treffer: **das aktive Fenster springt dorthin und hat die Datei bereits ausgewählt**.
+
+> Die erste Suche über den „gesamten PC" baut den Index einmal auf: als Administrator etwa eine Minute; ohne Rechte wird auf Verzeichnisdurchlauf zurückgefallen — langsamer, gleiche Ergebnisse. Danach geht es sofort.
+
 
 ## Farbvarianten gegen müde Augen
 

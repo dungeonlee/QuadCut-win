@@ -34,9 +34,16 @@ Switch between four, three or two panes at any time, and each pane can hold mult
 
 ![The global search box in the title bar, results filling the pane area](docs/search-en.png)
 
-The search box sits in the middle of the title bar; `Ctrl+F` focuses it from anywhere. Pick the scope on the right: **current folder**, **include subfolders**, or **the whole PC**. The first two answer instantly; the last one runs off an index built by reading the NTFS `$MFT` (about a minute the first time, instant afterwards).
+The search box sits in the middle of the title bar; `Ctrl+F` focuses it from anywhere. Three scopes — **current folder**, **include subfolders**, **the whole PC**. The first two read the directory live, so they are always current; "the whole PC" runs on an index QuadCut builds itself, **with no third-party engine involved** — no Everything, no Windows Search.
 
-Results fill the pane area only — the sidebar stays visible — with icons, sortable headers and draggable columns. Double-click any hit and the active pane jumps to it with the file already selected; no need to guess which drive it was on.
+That index comes straight from NTFS: we read the `$MFT` (the filesystem's master file table) once, pull 1.7 million paths with sizes and timestamps, and cache the result. Loading it takes about 2 seconds at startup; a query answers in 100–200 ms. No service, nothing left running — close QuadCut and nothing stays behind.
+
+Results are ranked, not alphabetical: a match at the start of the name comes first; `AppData`, `Windows`, `$Recycle.Bin` and `node_modules` — where same-name copies live — are pushed down, and Office lock files starting with `~$` sink to the bottom. Search "MAC地址" and the document you want is in the first three rows, not the thirtieth.
+
+Results fill the pane area only — the sidebar stays visible and clickable — with real system icons, sortable headers and draggable columns. Double-click any hit and **the active pane jumps there with the file already selected**; no need to guess which drive it was on.
+
+> The first "whole PC" search builds the index once: about a minute as administrator; without elevation it falls back to walking directories — slower, same results. After that it is instant.
+
 
 ## Themes that ease eye strain
 

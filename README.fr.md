@@ -34,9 +34,16 @@ Quatre, trois ou deux volets, commutable à tout moment, et chaque volet peut co
 
 ![La recherche globale au centre de la barre de titre, les résultats dans la zone des volets](docs/search-en.png)
 
-La zone de recherche occupe le centre de la barre de titre ; `Ctrl+F` y place le curseur à tout moment. Choisissez la portée à droite : **dossier actuel**, **inclure les sous-dossiers** ou **tout l'ordinateur**. Les deux premières répondent instantanément ; la dernière s'appuie sur un index construit en lisant le `$MFT` de NTFS (environ une minute la première fois, instantané ensuite).
+La zone de recherche occupe le centre de la barre de titre ; `Ctrl+F` y place le curseur à tout moment. Trois portées — **dossier actuel**, **inclure les sous-dossiers**, **tout l'ordinateur**. Les deux premières lisent le dossier en direct, donc toujours à jour ; « tout l'ordinateur » s'appuie sur un index que QuadCut construit lui-même, **sans aucun moteur tiers** — ni Everything, ni Windows Search.
 
-Les résultats n'occupent que la zone des volets — la barre latérale reste visible — avec icônes, en-têtes triables et colonnes redimensionnables. Double-cliquez sur un résultat : le volet actif s'y rend avec le fichier déjà sélectionné, sans avoir à deviner sur quel disque il se trouvait.
+Cet index est lu directement dans NTFS : le `$MFT` (table maître des fichiers) est parcouru une fois, 1,7 million de chemins avec tailles et dates en ressortent, puis sont mis en cache. Le chargement prend environ 2 secondes au démarrage, une requête répond en 100–200 ms. Aucun service, aucun processus résident — fermez QuadCut et il ne reste rien.
+
+Les résultats sont classés par pertinence, pas par ordre alphabétique : une correspondance en début de nom passe devant ; `AppData`, `Windows`, `$Recycle.Bin` et `node_modules` — les repaires de copies homonymes — sont rétrogradés, et les fichiers de verrouillage Office en `~$` tombent en bas. Cherchez « MAC地址 » : le document voulu est dans les trois premières lignes, pas à la trentième.
+
+Les résultats n'occupent que la zone des volets — la barre latérale reste visible et cliquable — avec les vraies icônes du système, des en-têtes triables et des colonnes redimensionnables. Double-cliquez sur un résultat : **le volet actif s'y rend avec le fichier déjà sélectionné**.
+
+> La première recherche « tout l'ordinateur » construit l'index une fois : environ une minute en administrateur ; sans élévation, QuadCut parcourt les dossiers — plus lent, mêmes résultats. Ensuite, c'est instantané.
+
 
 ## Des thèmes qui reposent les yeux
 
