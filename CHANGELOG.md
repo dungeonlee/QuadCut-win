@@ -6,6 +6,28 @@ Each release lists the same items twice — Chinese first, then English. The two
 
 ---
 
+## 1.8.6.1 · 2026-12-12
+
+**中文**
+
+- **地址栏改成面包屑**：路径分成可点的段，点哪一段就跳到那一层；点空白处才切成输入框。复制地址按钮照旧
+- **搜索三合一**：标题栏的全局搜索吸收格子内搜索的规则——`*.jpg`、`报告?` 通配符和 `;` / `|` 多条件都能用；格子工具栏上那个放大镜去掉了，不再让人犹豫该点哪个
+- 修复：最大化窗口里点搜索框，窗口会还原成小窗（标题栏把它当成了拖动）
+- 修复：从一个格子点另一个格子的标签，要点两次才生效（切格子时标签按钮被重建，第一下点击落空）
+- 图标：刷新换成系统标准字形（原来自己拼的弧线箭头方向是反的）；复制当前地址改成前后两个文件夹；预览图视图改成「一张图」（方框里有山和太阳）
+- **激活标签**：顶部橙线 + 整块淡色底 + 圆角，不再是一道孤零零的上边框
+
+**English**
+
+- **The address bar is now a breadcrumb**: the path is split into clickable segments — click one to jump to that level, click empty space to switch to an edit box. The copy-address button is unchanged
+- **One search instead of two**: the global search in the title bar now takes the in-pane rules — `*.jpg`, `?` wildcards and `;` / `|` for multiple conditions; the magnifier on the pane toolbar is gone so there is no longer a choice to make
+- Fixed: clicking the search box in a maximised window shrank the window back (the title bar treated it as a drag)
+- Fixed: clicking a tab in another pane needed two clicks (switching panes rebuilt the tab buttons, so the first click was lost)
+- Icons: refresh uses the system glyph (the hand-drawn arc had its arrow pointing the wrong way); copy-address shows two folders; the tile view shows a picture (frame with a mountain and a sun)
+- **The active tab**: a top accent line plus a soft tinted fill and rounded corners, instead of a lone top border
+
+---
+
 ## 1.8.6 · 2026-12-11
 
 **中文**
