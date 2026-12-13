@@ -16,7 +16,7 @@
 
 <h1 align="center"><img src="docs/title-fr.svg" width="217" height="64" alt="QuadCut" /></h1>
 
-<p align="center"><strong>Gestionnaire de fichiers à quatre volets · Windows 1.8.6.1</strong></p>
+<p align="center"><strong>Gestionnaire de fichiers à quatre volets · Windows</strong></p>
 
 Quiconque a déjà trié des photos avec l'Explorateur Windows connaît ces allers-retours : copier dans une fenêtre, coller dans une autre, et quelques minutes plus tard on ne sait plus laquelle est laquelle. Choisir la seule image nette parmi des dizaines de rafales oblige à double-cliquer sur chacune, zoomer, puis refermer.
 
@@ -50,6 +50,14 @@ Les résultats n'occupent que la zone des volets — la barre latérale reste vi
 ![Le thème vert clair, reposant pour les yeux](docs/1.png)
 
 Fixer le même gris pâle toute la journée est ce qu'il y a de plus fatigant. Cinq palettes — clair, sombre, vert reposant, blé chaud et fleur de cerisier — permettent de s'accorder à la lumière du jour et à l'humeur, pour trier et ranger plus longtemps sans se fatiguer les yeux. Le changement est immédiat et le choix est conservé après redémarrage.
+
+## Mur de photos : un dossier d'un coup d'œil
+
+La vue vignettes devient un mur de photos. Chaque image occupe sa propre proportion et chaque rangée est remplie bord à bord, avec un joint d'un pixel — aucun recadrage, aucun blanc, des dizaines de photos par écran. Les dossiers et documents gardent leur icône et une ligne de nom ; les photos restent muettes — passez à la vue grandes icônes si vous cherchez un nom.
+
+Pendant le décodage d'une vignette, une placeholdérisation pâle (montagne et soleil) remplace l'icône bleue de document, pour qu'un dossier plein de RAW ne devienne pas un mur de bleu.
+
+![Le mur de photos : rangées pleine largeur, proportions d'origine, joints d'un pixel](docs/photowall.jpg)
 
 ## Vérifier la netteté : Ctrl pour le 100 %
 
@@ -120,15 +128,15 @@ Marre du même logo ? Changez-le selon l'humeur : du bleu Guanlan éclatant au n
 
 ---
 
-## Téléchargement (1.8.6.1)
+## Téléchargement (1.9)
 
 | Version | Taille | Système recommandé |
 | --- | --- | --- |
-| `QuadCut-1.8.6.1-win-x64.exe` (complète) | env. 70 MB | Windows 10 2004 (19041) ou supérieur (64 bits), sans runtime à installer |
-| `QuadCut-1.8.6.1-win-x64-portable.zip` (complète) | env. 68 MB | Idem, à décompresser et lancer |
-| `QuadCut-1.8.6.1-win-x64-lite.zip` (allégée) | env. 7,1 MB | Windows 10 2004 (19041) ou supérieur (64 bits), runtime .NET 6+ requis |
+| `QuadCut-1.9-win-x64.exe` (complète) | env. 70 MB | Windows 10 2004 (19041) ou supérieur (64 bits), sans runtime à installer |
+| `QuadCut-1.9-win-x64-portable.zip` (complète) | env. 68 MB | Idem, à décompresser et lancer |
+| `QuadCut-1.9-win-x64-lite.zip` (allégée) | env. 7,1 MB | Windows 10 2004 (19041) ou supérieur (64 bits), runtime .NET 6+ requis |
 
-Téléchargement direct : [version complète](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.8.6.1-win-x64.exe) · [version portable zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.8.6.1-win-x64-portable.zip) · [version allégée zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.8.6.1-win-x64-lite.zip)
+Téléchargement direct : [version complète](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64.exe) · [version portable zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64-portable.zip) · [version allégée zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64-lite.zip)
 Si Windows affiche « Windows a protégé votre PC » au premier lancement, cliquez sur « Informations complémentaires → Exécuter quand même ».
 
 ---

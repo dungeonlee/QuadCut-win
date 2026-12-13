@@ -16,7 +16,7 @@
 
 <h1 align="center"><img src="docs/title-en.svg" width="217" height="64" alt="QuadCut" /></h1>
 
-<p align="center"><strong>Quad-pane file manager · Windows 1.8.6.1</strong></p>
+<p align="center"><strong>Quad-pane file manager · Windows</strong></p>
 
 Anyone who has sorted photos with Windows Explorer knows the back-and-forth: copy in one window, paste in another, and a few minutes later you can no longer tell which is which. Picking the one sharp frame out of dozens of burst shots means double-clicking each one, zooming in, and closing it again.
 
@@ -50,6 +50,14 @@ Results fill the pane area only — the sidebar stays visible and clickable — 
 ![The light green eye-care theme](docs/1.png)
 
 Staring at the same pale grey all day is the most tiring part. Five palettes — light, dark, eye-care green, warm wheat and cherry blossom — let you match the light in the room and your mood, so long culling and sorting sessions are easier on the eyes. Switching is instant, and the choice survives a restart.
+
+## Photo wall: sweep a whole folder at a glance
+
+The preview view is now a photo wall. Every picture is laid out at its own aspect ratio and each row is filled edge to edge with a 1 px seam — no cropping, no gaps, dozens of shots per screen. Folders and documents keep their icon plus one line of name; photos stay unlabelled — switch to the large-icon view when you really want filenames.
+
+While a thumbnail is still decoding you get a pale mountain-and-sun placeholder instead of the blue document icon, so a folder full of RAW files never turns into a wall of blue.
+
+![The photo wall: full-width rows at native aspect, 1 px seams](docs/photowall.jpg)
 
 ## Quick focus check: hold Ctrl for 100%
 
@@ -120,15 +128,15 @@ Tired of the same logo? Swap it to match your mood — from crisp Guanlan blue a
 
 ---
 
-## Download (1.8.6.1)
+## Download (1.9)
 
 | Build | Size | Recommended system |
 | --- | --- | --- |
-| `QuadCut-1.8.6.1-win-x64.exe` (full) | ~70 MB | Windows 10 2004 (19041) or later (64-bit), no runtime install needed |
-| `QuadCut-1.8.6.1-win-x64-portable.zip` (full) | ~68 MB | Same, just unzip and run |
-| `QuadCut-1.8.6.1-win-x64-lite.zip` (lite) | ~7.1 MB | Windows 10 2004 (19041) or later (64-bit), .NET 6+ desktop runtime required |
+| `QuadCut-1.9-win-x64.exe` (full) | ~70 MB | Windows 10 2004 (19041) or later (64-bit), no runtime install needed |
+| `QuadCut-1.9-win-x64-portable.zip` (full) | ~68 MB | Same, just unzip and run |
+| `QuadCut-1.9-win-x64-lite.zip` (lite) | ~7.1 MB | Windows 10 2004 (19041) or later (64-bit), .NET 6+ desktop runtime required |
 
-Direct download: [full](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.8.6.1-win-x64.exe) · [portable zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.8.6.1-win-x64-portable.zip) · [lite zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.8.6.1-win-x64-lite.zip)
+Direct download: [full](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64.exe) · [portable zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64-portable.zip) · [lite zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64-lite.zip)
 If Windows shows "Windows protected your PC" on first launch, click "More info → Run anyway".
 
 ---

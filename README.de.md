@@ -16,7 +16,7 @@
 
 <h1 align="center"><img src="docs/title-de.svg" width="217" height="64" alt="QuadCut" /></h1>
 
-<p align="center"><strong>Dateimanager mit vier Bereichen · Windows 1.8.6.1</strong></p>
+<p align="center"><strong>Dateimanager mit vier Bereichen · Windows</strong></p>
 
 Wer schon einmal Fotos mit dem Windows-Explorer sortiert hat, kennt das Hin und Her: im einen Fenster kopieren, im anderen einfügen, und nach ein paar Minuten weiß man nicht mehr, welches welches war. Aus Dutzenden Serienbildern das eine scharfe herauszusuchen heißt, jedes einzelne doppelzuklicken, zu vergrößern und wieder zu schließen.
 
@@ -50,6 +50,14 @@ Die Treffer füllen nur den Bereich der Fenster — die Seitenleiste bleibt sich
 ![Das hellgrüne Augenschon-Design](docs/1.png)
 
 Den ganzen Tag auf dasselbe blasse Grau zu starren, ermüdet am meisten. Fünf Paletten – hell, dunkel, augenschonendes Grün, Warmweizen und Kirschblüte – lassen sich dem Licht des Tages und der Stimmung anpassen, sodass stundenlanges Aussortieren und Aufräumen weniger anstrengt. Der Wechsel wirkt sofort und bleibt nach einem Neustart erhalten.
+
+## Fotowand: einen Ordner auf einen Blick
+
+Die Vorschauansicht ist jetzt eine Fotowand. Jedes Bild steht im eigenen Seitenverhältnis, jede Zeile wird randvoll gefüllt, die Fuge ist einen Pixel breit — kein Zuschnitt, keine Lücken, Dutzende Bilder pro Bildschirm. Ordner und Dokumente behalten ihr Symbol und eine Zeile Namen; Fotos bleiben unbeschriftet — für Dateinamen gibt es die Großsymbolansicht.
+
+Während ein Vorschaubild noch dekodiert wird, steht dort ein blasses Berg-und-Sonne-Platzhalterbild statt des blauen Dokumentsymbols; ein Ordner voller RAW-Dateien wird so keine blaue Wand.
+
+![Die Fotowand: Zeilen in Originalproportion, eine Pixel Fuge](docs/photowall.jpg)
 
 ## Schärfe prüfen: Strg für 100 %
 
@@ -120,15 +128,15 @@ Das gleiche Logo leid? Wechseln Sie es nach Stimmung – vom frischen Guanlan-Bl
 
 ---
 
-## Download (1.8.6.1)
+## Download (1.9)
 
 | Variante | Größe | Empfohlenes System |
 | --- | --- | --- |
-| `QuadCut-1.8.6.1-win-x64.exe` (vollständig) | ca. 70 MB | Windows 10 2004 (19041) oder neuer (64-Bit), keine Runtime nötig |
-| `QuadCut-1.8.6.1-win-x64-portable.zip` (vollständig) | ca. 68 MB | Ebenso, einfach entpacken und starten |
-| `QuadCut-1.8.6.1-win-x64-lite.zip` (schlank) | ca. 7,1 MB | Windows 10 2004 (19041) oder neuer (64-Bit), .NET 6+ Desktop-Runtime erforderlich |
+| `QuadCut-1.9-win-x64.exe` (vollständig) | ca. 70 MB | Windows 10 2004 (19041) oder neuer (64-Bit), keine Runtime nötig |
+| `QuadCut-1.9-win-x64-portable.zip` (vollständig) | ca. 68 MB | Ebenso, einfach entpacken und starten |
+| `QuadCut-1.9-win-x64-lite.zip` (schlank) | ca. 7,1 MB | Windows 10 2004 (19041) oder neuer (64-Bit), .NET 6+ Desktop-Runtime erforderlich |
 
-Direkter Download: [vollständige](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.8.6.1-win-x64.exe) · [Portable-ZIP](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.8.6.1-win-x64-portable.zip) · [schlanke ZIP](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.8.6.1-win-x64-lite.zip)
+Direkter Download: [vollständige](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64.exe) · [Portable-ZIP](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64-portable.zip) · [schlanke ZIP](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64-lite.zip)
 Zeigt Windows beim ersten Start „Windows hat Ihren PC geschützt“, auf „Weitere Informationen → Trotzdem ausführen“ klicken.
 
 ---

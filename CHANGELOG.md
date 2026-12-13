@@ -6,6 +6,30 @@ Each release lists the same items twice — Chinese first, then English. The two
 
 ---
 
+## 1.9 · 2026-12-13
+
+**中文**
+
+- **照片墙（重大更新）**：「预览图」视图改成一面照片墙——每张图按原比例铺满整行，缝只有 1px，不裁切、不留白；文件夹与文档保留图标加一行名字，照片本身不写字；缩略图解码前摆淡色的山峰与太阳（RAW 读不出预览也不铺系统蓝图标）；选中改为橙线内描边；滚动/宽度变化时视线不跳
+- **窗口最小尺寸修好**：无边框窗口原来能拖成 250×270 的小方块，现在卡在 900×460（按 DPI 换算）
+- 新增第五套配色「樱粉」：淡粉底 + 柔紫强调；配色入口收成一个圆点下拉菜单，图标是三条斜色带
+- AI 图信息扩展：JPEG / TIFF 的 EXIF UserComment、WebP 的 EXIF 与 XMP、NovelAI 的双层 JSON 都能读了，A1111 的 `Civitai resources:` 不再混进提示词
+- 地址栏改成面包屑；搜索三合一（通配符与 `;` 多条件进全局搜索）
+- 标签激活态定稿：圆角 + 顶部橙线 + 淡色底；跨格点标签一次就中
+- 复制当前地址改成前后两份文本文件；预览栏那条 100% 提示只在图片上出现
+
+**English**
+
+- **Photo wall (major update)**: the "preview" view is now a photo wall — every picture laid out at its own aspect ratio and each row filled edge to edge with a 1 px seam, no cropping and no gaps. Folders and documents keep their icon plus one line of name; photos stay unlabelled. While a thumbnail is still decoding you get a pale mountain-and-sun placeholder instead of the blue document icon, so a folder of RAW files won't turn into a wall of blue. Selection is an inner accent stroke; the view stays put when the width changes
+- **Minimum window size fixed**: the borderless window could be dragged down to a 250×270 box; it now stops at 900×460 (scaled by DPI)
+- A fifth palette, "cherry blossom": pale pink with soft purple accents; the palette switcher is one dot that opens a menu, drawn as three diagonal bands
+- More AI metadata: EXIF UserComment in JPEG/TIFF, EXIF and XMP in WebP, NovelAI's nested JSON; A1111's `Civitai resources:` list no longer leaks into the prompt
+- The address bar is a breadcrumb; one search field for everything (wildcards and `;` alternation now work globally)
+- Final tab styling: rounded top, accent line, soft tinted fill; clicking a tab in another pane takes one click
+- The copy-address icon is now two text files; the 100 % hint only shows on images
+
+---
+
 ## 1.8.6.1 · 2026-12-12
 
 **中文**

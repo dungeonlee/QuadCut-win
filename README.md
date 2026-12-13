@@ -16,7 +16,7 @@
 
 <h1 align="center"><img src="docs/title-zh.svg" width="304" height="64" alt="QuadCut 快卡" /></h1>
 
-<p align="center"><strong>四宫格文件管理器 · Windows 版 1.8.6.1</strong></p>
+<p align="center"><strong>四宫格文件管理器 · Windows 版</strong></p>
 
 用 Windows 资源管理器整理过照片的人都懂那种来回折腾：一个窗口复制，另一个窗口粘贴，过一会儿就分不清哪个是哪个；几十张连拍里挑一张焦点清晰的，得一张张双击放大再关掉。
 
@@ -50,6 +50,14 @@ QuadCut 把这件事摊平在一屏里：四格同时开着，左边选、右边
 ![浅绿护眼主题的主界面](docs/1.png)
 
 整天盯着一层不变的浅灰最累眼。浅色、深色、护眼绿、暖麦、樱粉五套界面配色，按当天的光线和心情换一套，长时间挑片、整理素材不那么费神。切换即时生效，重启后还记得上次选的哪套。
+
+## 照片墙：一眼扫完一个文件夹
+
+预览图视图换成了一面照片墙。每张图按自己的原比例排进整行，缝只有 1px，不裁切也不留白，一屏能扫完几十张。文件夹和文档保留图标加一行名字，照片本身不写字——想认名字，切到大图标模式去看。
+
+缩略图还没解码完的时候不会铺那个蓝色文件图标，先摆一张淡色的山峰和太阳；混着 RAW 的目录也一样，读不出预览的就一直留在占位上，整屏不会被打成一片蓝。
+
+![照片墙：按原比例铺满整行，图片之间只留 1px](docs/photowall.jpg)
 
 ## 焦点快查：按住 Ctrl，100% 看原图
 
@@ -120,15 +128,15 @@ AI 图查参数不必开启 AI 软件：ComfyUI、A1111 / SD.Next 写进 PNG 的
 
 ---
 
-## 下载（1.8.6.1）
+## 下载（1.9）
 
 | 版本 | 大小 | 推荐系统 |
 | --- | --- | --- |
-| `QuadCut-1.8.6.1-win-x64.exe`（全量版） | 约 70 MB | Windows 10 2004 (19041) 及以上（64 位），免装运行库 |
-| `QuadCut-1.8.6.1-win-x64-portable.zip`（全量版） | 约 68 MB | 同上，解压即用 |
-| `QuadCut-1.8.6.1-win-x64-lite.zip`（精简版） | 约 7.1 MB | Windows 10 2004 (19041) 及以上（64 位），需已装 .NET 6+ 桌面运行时 |
+| `QuadCut-1.9-win-x64.exe`（全量版） | 约 70 MB | Windows 10 2004 (19041) 及以上（64 位），免装运行库 |
+| `QuadCut-1.9-win-x64-portable.zip`（全量版） | 约 68 MB | 同上，解压即用 |
+| `QuadCut-1.9-win-x64-lite.zip`（精简版） | 约 7.1 MB | Windows 10 2004 (19041) 及以上（64 位），需已装 .NET 6+ 桌面运行时 |
 
-直接下载：[全量版](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.8.6.1-win-x64.exe) · [便携版 zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.8.6.1-win-x64-portable.zip) · [精简版 zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.8.6.1-win-x64-lite.zip)
+直接下载：[全量版](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64.exe) · [便携版 zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64-portable.zip) · [精简版 zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64-lite.zip)
 首次打开如果 Windows 提示「已保护你的电脑」，点「更多信息 → 仍要运行」即可。
 
 ---

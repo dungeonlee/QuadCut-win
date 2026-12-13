@@ -16,7 +16,7 @@
 
 <h1 align="center"><img src="docs/title-ko.svg" width="217" height="64" alt="QuadCut" /></h1>
 
-<p align="center"><strong>4분할 파일 관리자 · Windows 1.8.6.1</strong></p>
+<p align="center"><strong>4분할 파일 관리자 · Windows</strong></p>
 
 Windows 탐색기로 사진을 정리해 본 사람이라면 그 왕복을 압니다. 한 창에서 복사하고 다른 창에서 붙여넣고, 몇 분 지나면 어느 쪽이 어느 쪽인지 헷갈립니다. 연사로 찍은 수십 장 중 초점이 맞은 한 장을 고르려면 한 장씩 더블클릭해 확대하고 다시 닫아야 하죠.
 
@@ -50,6 +50,14 @@ QuadCut은 이 일을 한 화면에 펼칩니다. 네 칸을 동시에 열어 �
 ![연한 초록 아이케어 테마 화면](docs/1.png)
 
 하루 종일 똑같은 연회색을 보는 것이 가장 피곤합니다. 라이트·다크·아이케어 그린·웜 밀·벚꽃 다섯 가지 테마를 그날의 조도와 기분에 맞춰 고를 수 있어, 오래 사진을 고르고 자료를 정리해도 덜 지칩니다. 전환은 즉시 적용되고, 다시 실행해도 지난번 테마를 기억합니다.
+
+## 사진 벽: 폴더 하나를 한눈에
+
+미리보기 보기가 사진 벽으로 바뀌었습니다. 사진마다 원래 비율 그대로 한 줄을 가득 채우고, 틈은 1px뿐입니다. 잘라내지도, 여백을 두지도 않으며 한 화면에 수십 장이 들어갑니다. 폴더와 문서는 아이콘과 한 줄 이름을 남기고, 사진에는 이름을 쓰지 않습니다. 이름이 필요하면 큰 아이콘 보기로 바꾸세요.
+
+썸네일이 아직 디코딩 중일 때 파란 문서 아이콘을 깔지 않고, 연한 산과 해가 있는 자리표시자를 놓습니다. RAW가 섞인 폴더에서도 화면이 파랗게 덮이지 않습니다.
+
+![사진 벽: 원래 비율로 줄을 채우고 틈은 1px](docs/photowall.jpg)
 
 ## 포커스 확인: Ctrl을 누르면 100%
 
@@ -120,15 +128,15 @@ AI 이미지의 파라미터를 보려고 AI 프로그램을 켤 필요가 없�
 
 ---
 
-## 다운로드 (1.8.6.1)
+## 다운로드 (1.9)
 
 | 빌드 | 크기 | 권장 시스템 |
 | --- | --- | --- |
-| `QuadCut-1.8.6.1-win-x64.exe` (전체 버전) | 약 70 MB | Windows 10 2004 (19041) 이상 (64비트), 런타임 설치 불필요 |
-| `QuadCut-1.8.6.1-win-x64-portable.zip` (전체 버전) | 약 68 MB | 동일, 압축을 풀면 바로 실행 |
-| `QuadCut-1.8.6.1-win-x64-lite.zip` (라이트 버전) | 약 7.1 MB | Windows 10 2004 (19041) 이상 (64비트), .NET 6+ 데스크톱 런타임 필요 |
+| `QuadCut-1.9-win-x64.exe` (전체 버전) | 약 70 MB | Windows 10 2004 (19041) 이상 (64비트), 런타임 설치 불필요 |
+| `QuadCut-1.9-win-x64-portable.zip` (전체 버전) | 약 68 MB | 동일, 압축을 풀면 바로 실행 |
+| `QuadCut-1.9-win-x64-lite.zip` (라이트 버전) | 약 7.1 MB | Windows 10 2004 (19041) 이상 (64비트), .NET 6+ 데스크톱 런타임 필요 |
 
-바로 다운로드: [전체 버전](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.8.6.1-win-x64.exe) · [포터블 zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.8.6.1-win-x64-portable.zip) · [라이트 버전 zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.8.6.1-win-x64-lite.zip)
+바로 다운로드: [전체 버전](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64.exe) · [포터블 zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64-portable.zip) · [라이트 버전 zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64-lite.zip)
 처음 실행할 때 Windows가 "Windows의 PC 보호"를 표시하면 "추가 정보 → 실행"을 선택하세요.
 
 ---
