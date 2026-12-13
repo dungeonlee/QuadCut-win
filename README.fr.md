@@ -49,7 +49,7 @@ Les résultats n'occupent que la zone des volets — la barre latérale reste vi
 
 ![Le thème vert clair, reposant pour les yeux](docs/1.png)
 
-Fixer le même gris pâle toute la journée est ce qu'il y a de plus fatigant. Quatre palettes — clair, sombre, vert reposant et blé chaud — permettent de s'accorder à la lumière du jour et à l'humeur, pour trier et ranger plus longtemps sans se fatiguer les yeux. Le changement est immédiat et le choix est conservé après redémarrage.
+Fixer le même gris pâle toute la journée est ce qu'il y a de plus fatigant. Cinq palettes — clair, sombre, vert reposant, blé chaud et fleur de cerisier — permettent de s'accorder à la lumière du jour et à l'humeur, pour trier et ranger plus longtemps sans se fatiguer les yeux. Le changement est immédiat et le choix est conservé après redémarrage.
 
 ## Vérifier la netteté : Ctrl pour le 100 %
 

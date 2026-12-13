@@ -16,6 +16,8 @@ Each release lists the same items twice — Chinese first, then English. The two
 - 修复：从一个格子点另一个格子的标签，要点两次才生效（切格子时标签按钮被重建，第一下点击落空）
 - 图标：刷新换成系统标准字形（原来自己拼的弧线箭头方向是反的）；复制当前地址改成前后两个文件夹；预览图视图改成「一张图」（方框里有山和太阳）
 - **激活标签**：顶部橙线 + 整块淡色底 + 圆角，不再是一道孤零零的上边框
+- **新增「樱粉」配色**：淡粉底 + 柔紫强调，界面配色从四套变五套；配色入口收成一个圆点，点开才展开
+- **AI 图信息**：JPEG / TIFF 的 EXIF UserComment、WebP 的 EXIF 与 XMP、NovelAI 的双层 JSON 都能读了（以前只认 PNG 文本块）；A1111 的 `Civitai resources:` 资源清单不再混进提示词
 
 **English**
 
@@ -25,6 +27,8 @@ Each release lists the same items twice — Chinese first, then English. The two
 - Fixed: clicking a tab in another pane needed two clicks (switching panes rebuilt the tab buttons, so the first click was lost)
 - Icons: refresh uses the system glyph (the hand-drawn arc had its arrow pointing the wrong way); copy-address shows two folders; the tile view shows a picture (frame with a mountain and a sun)
 - **The active tab**: a top accent line plus a soft tinted fill and rounded corners, instead of a lone top border
+- **A fifth palette, "cherry blossom"**: pale pink with soft purple accents; the palette switcher is now one dot that opens a menu
+- **AI metadata**: EXIF UserComment in JPEG/TIFF, EXIF and XMP in WebP, and NovelAI's nested JSON all read now (it used to be PNG text chunks only); A1111's `Civitai resources:` list no longer leaks into the prompt
 
 ---
 

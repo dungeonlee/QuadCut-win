@@ -49,7 +49,7 @@ Results fill the pane area only — the sidebar stays visible and clickable — 
 
 ![The light green eye-care theme](docs/1.png)
 
-Staring at the same pale grey all day is the most tiring part. Four palettes — light, dark, eye-care green and warm wheat — let you match the light in the room and your mood, so long culling and sorting sessions are easier on the eyes. Switching is instant, and the choice survives a restart.
+Staring at the same pale grey all day is the most tiring part. Five palettes — light, dark, eye-care green, warm wheat and cherry blossom — let you match the light in the room and your mood, so long culling and sorting sessions are easier on the eyes. Switching is instant, and the choice survives a restart.
 
 ## Quick focus check: hold Ctrl for 100%
 

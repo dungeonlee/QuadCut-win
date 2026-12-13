@@ -49,7 +49,7 @@ Die Treffer füllen nur den Bereich der Fenster — die Seitenleiste bleibt sich
 
 ![Das hellgrüne Augenschon-Design](docs/1.png)
 
-Den ganzen Tag auf dasselbe blasse Grau zu starren, ermüdet am meisten. Vier Paletten – hell, dunkel, augenschonendes Grün und Warmweizen – lassen sich dem Licht des Tages und der Stimmung anpassen, sodass stundenlanges Aussortieren und Aufräumen weniger anstrengt. Der Wechsel wirkt sofort und bleibt nach einem Neustart erhalten.
+Den ganzen Tag auf dasselbe blasse Grau zu starren, ermüdet am meisten. Fünf Paletten – hell, dunkel, augenschonendes Grün, Warmweizen und Kirschblüte – lassen sich dem Licht des Tages und der Stimmung anpassen, sodass stundenlanges Aussortieren und Aufräumen weniger anstrengt. Der Wechsel wirkt sofort und bleibt nach einem Neustart erhalten.
 
 ## Schärfe prüfen: Strg für 100 %
 
