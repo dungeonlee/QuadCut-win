@@ -128,15 +128,15 @@ AI 画像のパラメーターを見るのに AI ソフトを起動する必要�
 
 ---
 
-## ダウンロード（1.9）
+## ダウンロード（1.9.1）
 
 | ビルド | サイズ | 推奨システム |
 | --- | --- | --- |
-| `QuadCut-1.9-win-x64.exe`（フル版） | 約 70 MB | Windows 10 2004 (19041) 以降（64 ビット）、ランタイム不要 |
-| `QuadCut-1.9-win-x64-portable.zip`（フル版） | 約 68 MB | 同上、解凍してすぐ使える |
-| `QuadCut-1.9-win-x64-lite.zip`（ライト版） | 約 7.1 MB | Windows 10 2004 (19041) 以降（64 ビット）、.NET 6+ デスクトップランタイムが必要 |
+| `QuadCut-1.9.1-win-x64.exe`（フル版） | 約 70 MB | Windows 10 2004 (19041) 以降（64 ビット）、ランタイム不要 |
+| `QuadCut-1.9.1-win-x64-portable.zip`（フル版） | 約 68 MB | 同上、解凍してすぐ使える |
+| `QuadCut-1.9.1-win-x64-lite.zip`（ライト版） | 約 7.1 MB | Windows 10 2004 (19041) 以降（64 ビット）、.NET 6+ デスクトップランタイムが必要 |
 
-直接ダウンロード：[フル版](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64.exe) · [ポータブル zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64-portable.zip) · [ライト版 zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64-lite.zip)
+直接ダウンロード：[フル版](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9.1-win-x64.exe) · [ポータブル zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9.1-win-x64-portable.zip) · [ライト版 zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9.1-win-x64-lite.zip)
 初回起動時に「Windows によって PC が保護されました」と表示されたら、「詳細情報」→「実行」を選んでください。
 
 ---

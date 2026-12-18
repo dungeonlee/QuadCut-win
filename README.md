@@ -128,15 +128,15 @@ AI 图查参数不必开启 AI 软件：ComfyUI、A1111 / SD.Next 写进 PNG 的
 
 ---
 
-## 下载（1.9）
+## 下载（1.9.1）
 
 | 版本 | 大小 | 推荐系统 |
 | --- | --- | --- |
-| `QuadCut-1.9-win-x64.exe`（全量版） | 约 70 MB | Windows 10 2004 (19041) 及以上（64 位），免装运行库 |
-| `QuadCut-1.9-win-x64-portable.zip`（全量版） | 约 68 MB | 同上，解压即用 |
-| `QuadCut-1.9-win-x64-lite.zip`（精简版） | 约 7.1 MB | Windows 10 2004 (19041) 及以上（64 位），需已装 .NET 6+ 桌面运行时 |
+| `QuadCut-1.9.1-win-x64.exe`（全量版） | 约 70 MB | Windows 10 2004 (19041) 及以上（64 位），免装运行库 |
+| `QuadCut-1.9.1-win-x64-portable.zip`（全量版） | 约 68 MB | 同上，解压即用 |
+| `QuadCut-1.9.1-win-x64-lite.zip`（精简版） | 约 7.1 MB | Windows 10 2004 (19041) 及以上（64 位），需已装 .NET 6+ 桌面运行时 |
 
-直接下载：[全量版](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64.exe) · [便携版 zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64-portable.zip) · [精简版 zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64-lite.zip)
+直接下载：[全量版](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9.1-win-x64.exe) · [便携版 zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9.1-win-x64-portable.zip) · [精简版 zip](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9.1-win-x64-lite.zip)
 首次打开如果 Windows 提示「已保护你的电脑」，点「更多信息 → 仍要运行」即可。
 
 ---

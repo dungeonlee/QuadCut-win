@@ -6,6 +6,32 @@ Each release lists the same items twice — Chinese first, then English. The two
 
 ---
 
+## 1.9.1 · 2026-12-18
+
+**中文**
+
+- **照片墙改成列式瀑布流**：列宽固定、每张图按自己的宽高比定高，条目放进当前最矮的列；列数用 `floor` 算（列宽不小于目标值），缝 2px；宽高比限幅 1:3…3:1，未知按 4:3；EXIF 方向 5–8 交换宽高；宽高比缓存落盘（重启不重读）
+- **RAW 直接预览**：不装微软 Raw Image Extension 也能看 ARW / CR2 / CR3 / NEF / DNG / ORF / RW2 / PEF / RAF 等——从 RAW 里抠内嵌 JPEG 预览（TIFF IFD 的 JpegInterchangeFormat / JpegFromRaw / JPEG strip、RAF 头偏移、CR3 的 PRVW box），只认基线/渐进 JPEG（排除传感器数据的无损 JPEG），按 RAW 自身方向旋转
+- **缩略图磁盘缓存 256MB**：同文件同尺寸重启后直接命中；有透明通道存 PNG、不透明存 JPEG，超限按最近使用时间淘汰
+- 修复：中图标视图里 .json / .txt / .db 等通用图标背后出现**黑框**（透明图标被压成 JPEG，透明区变黑；现在有 alpha 存 PNG，旧缓存自动失效）
+- 修复：搜索只认文件名，路径里碰巧含关键词的文件不再出现在结果里
+- 修复：点几下再点搜索框，最大化窗口会还原成小窗（拖动还原状态泄漏）
+- 修复：弹出 U 盘前先把打开该盘的标签挪回系统盘，弹完不再跳回主页
+- 新增：右键菜单「复制文件地址」（Win10 也有，多选时一行一个路径）
+
+**English**
+
+- **The photo wall is now a column masonry**: fixed column width, each picture as tall as its own aspect ratio demands, items dropped into the shortest column; column count uses `floor` (columns never narrower than the target), 2 px seam; aspect clamped to 1:3…3:1 with 4:3 as the unknown fallback; EXIF orientations 5–8 swap width and height; the aspect cache is persisted to disk so restarts don't re-read headers
+- **RAW previews without any codec pack**: ARW / CR2 / CR3 / NEF / DNG / ORF / RW2 / PEF / RAF and friends show their embedded JPEG preview (TIFF IFD JpegInterchangeFormat / JpegFromRaw / JPEG strips, the RAF header offset, CR3's PRVW box); only baseline/progressive JPEGs count (sensor lossless JPEGs are rejected) and the picture is rotated by the RAW file's own orientation
+- **A 256 MB on-disk thumbnail cache**: same file, same size, instant after a restart; transparent images are stored as PNG, opaque ones as JPEG, evicted least-recently-used
+- Fixed: generic document icons (.json / .txt / .db …) showed a **black square** behind them in the medium-icon view (transparent icons were flattened into JPEG; they are PNG now and old cache entries are ignored)
+- Fixed: search matches file names only — a path that merely contains the keyword no longer brings the file up
+- Fixed: clicking the search box after a few clicks shrank a maximised window back (a stale drag-to-restore flag)
+- Fixed: ejecting a USB drive first moves tabs pointing at it back to the system drive, so the pane no longer falls back to the home page
+- Added: **Copy as path** in the context menu, on Windows 10 too (one path per line when several are selected)
+
+---
+
 ## 1.9 · 2026-12-13
 
 **中文**

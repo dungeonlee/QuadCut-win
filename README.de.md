@@ -128,15 +128,15 @@ Das gleiche Logo leid? Wechseln Sie es nach Stimmung – vom frischen Guanlan-Bl
 
 ---
 
-## Download (1.9)
+## Download (1.9.1)
 
 | Variante | Größe | Empfohlenes System |
 | --- | --- | --- |
-| `QuadCut-1.9-win-x64.exe` (vollständig) | ca. 70 MB | Windows 10 2004 (19041) oder neuer (64-Bit), keine Runtime nötig |
-| `QuadCut-1.9-win-x64-portable.zip` (vollständig) | ca. 68 MB | Ebenso, einfach entpacken und starten |
-| `QuadCut-1.9-win-x64-lite.zip` (schlank) | ca. 7,1 MB | Windows 10 2004 (19041) oder neuer (64-Bit), .NET 6+ Desktop-Runtime erforderlich |
+| `QuadCut-1.9.1-win-x64.exe` (vollständig) | ca. 70 MB | Windows 10 2004 (19041) oder neuer (64-Bit), keine Runtime nötig |
+| `QuadCut-1.9.1-win-x64-portable.zip` (vollständig) | ca. 68 MB | Ebenso, einfach entpacken und starten |
+| `QuadCut-1.9.1-win-x64-lite.zip` (schlank) | ca. 7,1 MB | Windows 10 2004 (19041) oder neuer (64-Bit), .NET 6+ Desktop-Runtime erforderlich |
 
-Direkter Download: [vollständige](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64.exe) · [Portable-ZIP](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64-portable.zip) · [schlanke ZIP](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9-win-x64-lite.zip)
+Direkter Download: [vollständige](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9.1-win-x64.exe) · [Portable-ZIP](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9.1-win-x64-portable.zip) · [schlanke ZIP](https://github.com/dungeonlee/QuadCut-win/releases/latest/download/QuadCut-1.9.1-win-x64-lite.zip)
 Zeigt Windows beim ersten Start „Windows hat Ihren PC geschützt“, auf „Weitere Informationen → Trotzdem ausführen“ klicken.
 
 ---
