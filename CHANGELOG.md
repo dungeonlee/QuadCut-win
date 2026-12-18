@@ -18,6 +18,7 @@ Each release lists the same items twice — Chinese first, then English. The two
 - 修复：点几下再点搜索框，最大化窗口会还原成小窗（拖动还原状态泄漏）
 - 修复：弹出 U 盘前先把打开该盘的标签挪回系统盘，弹完不再跳回主页
 - 新增：右键菜单「复制文件地址」（Win10 也有，多选时一行一个路径）
+- 修复：快捷方式（.lnk）在 QuadCut 里重命名时去掉「快捷方式.lnk」会变成普通文件——现在输入框和资源管理器一样不显示 .lnk，提交时自动补回
 
 **English**
 
@@ -29,6 +30,7 @@ Each release lists the same items twice — Chinese first, then English. The two
 - Fixed: clicking the search box after a few clicks shrank a maximised window back (a stale drag-to-restore flag)
 - Fixed: ejecting a USB drive first moves tabs pointing at it back to the system drive, so the pane no longer falls back to the home page
 - Added: **Copy as path** in the context menu, on Windows 10 too (one path per line when several are selected)
+- Fixed: renaming a shortcut (.lnk) in QuadCut after removing “ - shortcut.lnk” turned it into a plain file — the edit box now hides .lnk like Explorer does and appends it back on commit
 
 ---
 
