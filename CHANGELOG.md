@@ -19,6 +19,7 @@ Each release lists the same items twice — Chinese first, then English. The two
 - 修复：弹出 U 盘前先把打开该盘的标签挪回系统盘，弹完不再跳回主页
 - 新增：右键菜单「复制文件地址」（Win10 也有，多选时一行一个路径）
 - 修复：快捷方式（.lnk）在 QuadCut 里重命名时去掉「快捷方式.lnk」会变成普通文件——现在输入框和资源管理器一样不显示 .lnk，提交时自动补回
+- 修复：预览栏选中快捷方式 / 换过图标的目录时在 UI 线程同步问 shell，目标不可达会卡到「未响应」——现在缓存命中才同步，其余放后台；配置写盘改为先写临时文件再替换；卡顿日志的面包屑用完归零
 
 **English**
 
@@ -31,6 +32,7 @@ Each release lists the same items twice — Chinese first, then English. The two
 - Fixed: ejecting a USB drive first moves tabs pointing at it back to the system drive, so the pane no longer falls back to the home page
 - Added: **Copy as path** in the context menu, on Windows 10 too (one path per line when several are selected)
 - Fixed: renaming a shortcut (.lnk) in QuadCut after removing “ - shortcut.lnk” turned it into a plain file — the edit box now hides .lnk like Explorer does and appends it back on commit
+- Fixed: the preview pane asked the shell for icons synchronously on the UI thread when a shortcut or a custom-icon folder was selected, which could hang until Windows reported “not responding” if the target was unreachable — cached icons are still shown at once and the rest are fetched in the background; the config is written to a temp file first; the stall-log breadcrumb resets when an operation ends
 
 ---
 
