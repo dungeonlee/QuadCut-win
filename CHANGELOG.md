@@ -6,6 +6,26 @@ Each release lists the same items twice — Chinese first, then English. The two
 
 ---
 
+## 1.9.2 · 2026-12-27
+
+**中文**
+
+- **预览栏直接看 Excel / Word**：xlsx 显示表格网格（行号列标、多工作表页签切换），docx 显示文档正文（标题、加粗、列表、表格），不再只给首页缩略图；空表/坏文件/超大文件有明确提示
+- **空格键快速查看**：选中 xlsx / docx 按空格弹出独立的快速查看窗口，再按空格或 Esc 关闭（参考 Finder Quick Look / Arke）；其他文件类型不抢空格
+- 修复：快捷方式（.lnk）的 F2 改名框比普通文件大一圈——按带 .lnk 的名字找名字块落空，退回到了整个条目区域
+- 修复：改名框收掉后名字气泡立刻弹出来，看着像改名框没消失（改名成功后 1.4 秒内压住 ToolTip）
+- 修复：同一格内原地拖动文件会变成「名字 副本1」（实际只改了名、没有副本）——同目录里没按 Ctrl 的拖动现在是空操作，只有 Ctrl 拖动或粘贴才生成副本
+
+**English**
+
+- **Excel / Word content in the preview pane**: xlsx shows a real table grid (row/column headers, sheet tabs to switch), docx shows the document body (headings, bold, lists, tables) instead of a first-page thumbnail; empty sheets, corrupt files and oversized files get clear messages
+- **Space-bar quick look**: with an xlsx / docx selected, press Space to open a separate quick-look window; press Space again or Esc to close (after Finder Quick Look / Arke); other file types keep Space for the list
+- Fixed: the F2 rename box for a shortcut (.lnk) was much larger than for a normal file — it looked for the name block by the name including .lnk, missed, and fell back to the whole item bounds
+- Fixed: after a rename the name tooltip popped up at once, looking like the edit box had not gone away (tooltips are now suppressed for 1.4 s after a successful rename)
+- Fixed: dragging a file a little inside the same pane turned it into “name copy1” (a rename only, no actual copy) — a same-folder drag without Ctrl is now a no-op; only Ctrl-drag or paste creates a copy
+
+---
+
 ## 1.9.1 · 2026-12-18
 
 **中文**
