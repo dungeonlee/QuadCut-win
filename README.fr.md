@@ -57,7 +57,7 @@ La vue vignettes devient un mur de photos. Chaque image occupe sa propre proport
 
 Pendant le décodage d'une vignette, une placeholdérisation pâle (montagne et soleil) remplace l'icône bleue de document, pour qu'un dossier plein de RAW ne devienne pas un mur de bleu.
 
-![Le mur de photos : rangées pleine largeur, proportions d'origine, joints d'un pixel](docs/photowall.jpg)
+![Le mur de photos : une mosaïque en colonnes, chaque photo à la hauteur de son ratio, joints de 2 px](docs/photowall.jpg)
 
 ## Vérifier la netteté : Ctrl pour le 100 %
 

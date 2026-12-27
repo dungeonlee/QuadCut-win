@@ -57,7 +57,7 @@ The preview view is now a photo wall. Every picture is laid out at its own aspec
 
 While a thumbnail is still decoding you get a pale mountain-and-sun placeholder instead of the blue document icon, so a folder full of RAW files never turns into a wall of blue.
 
-![The photo wall: full-width rows at native aspect, 1 px seams](docs/photowall.jpg)
+![The photo wall: a column masonry, each photo as tall as its aspect ratio demands, 2 px seams](docs/photowall.jpg)
 
 ## Quick focus check: hold Ctrl for 100%
 

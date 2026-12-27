@@ -57,7 +57,7 @@ Die Vorschauansicht ist jetzt eine Fotowand. Jedes Bild steht im eigenen Seitenv
 
 Während ein Vorschaubild noch dekodiert wird, steht dort ein blasses Berg-und-Sonne-Platzhalterbild statt des blauen Dokumentsymbols; ein Ordner voller RAW-Dateien wird so keine blaue Wand.
 
-![Die Fotowand: Zeilen in Originalproportion, eine Pixel Fuge](docs/photowall.jpg)
+![Die Fotowand: ein Spalten-Masonry, jedes Foto so hoch wie sein Seitenverhältnis, 2-Pixel-Fugen](docs/photowall.jpg)
 
 ## Schärfe prüfen: Strg für 100 %
 
